@@ -1,0 +1,4 @@
+C:\Users\Lenovo\source\repos\MauiAppHybrid\MauiAppHybrid\wwwroot\css\bootstrap\bootstrap.min.css
+C:\Users\Lenovo\source\repos\MauiAppHybrid\MauiAppHybrid\wwwroot\css\app.css
+C:\Users\Lenovo\source\repos\MauiAppHybrid\MauiAppHybrid\wwwroot\index.html
+C:\Users\Lenovo\source\repos\MauiAppHybrid\MauiAppHybrid\wwwroot\css\bootstrap\bootstrap.min.css.map

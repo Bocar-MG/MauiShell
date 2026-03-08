@@ -1,0 +1,166 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|c:\\users\\lenovo\\desktop\\architect se\\swe_projects\\dotnet\\mauiapphybrid_shell_tab\\mauiapphybrid\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|solutionrelative:mauiapphybrid\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|c:\\users\\lenovo\\desktop\\architect se\\swe_projects\\dotnet\\mauiapphybrid_shell_tab\\mauiapphybrid\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|solutionrelative:mauiapphybrid\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|c:\\users\\lenovo\\desktop\\architect se\\swe_projects\\dotnet\\mauiapphybrid_shell_tab\\mauiapphybrid\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|solutionrelative:mauiapphybrid\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|c:\\users\\lenovo\\desktop\\architect se\\swe_projects\\dotnet\\mauiapphybrid_shell_tab\\mauiapphybrid\\components\\blazorcontentpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|solutionrelative:mauiapphybrid\\components\\blazorcontentpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|c:\\users\\lenovo\\desktop\\architect se\\swe_projects\\dotnet\\mauiapphybrid_shell_tab\\mauiapphybrid\\components\\blazorshellcontent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|solutionrelative:mauiapphybrid\\components\\blazorshellcontent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|c:\\users\\lenovo\\desktop\\architect se\\swe_projects\\dotnet\\mauiapphybrid_shell_tab\\mauiapphybrid\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|solutionrelative:mauiapphybrid\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|c:\\users\\lenovo\\desktop\\architect se\\swe_projects\\dotnet\\mauiapphybrid_shell_tab\\mauiapphybrid\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|solutionrelative:mauiapphybrid\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|c:\\users\\lenovo\\desktop\\architect se\\swe_projects\\dotnet\\mauiapphybrid_shell_tab\\mauiapphybrid\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9461870A-22C0-443A-B9FF-C4643E0BB8A2}|MauiAppHybrid\\MauiAppHybrid.csproj|solutionrelative:mauiapphybrid\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\App.xaml",
+              "RelativeDocumentMoniker": "MauiAppHybrid\\App.xaml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\App.xaml",
+              "RelativeToolTip": "MauiAppHybrid\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-01-03T22:20:36.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppHybrid\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\App.xaml.cs",
+              "RelativeToolTip": "MauiAppHybrid\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T22:18:06.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppHybrid\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\MainPage.xaml.cs",
+              "RelativeToolTip": "MauiAppHybrid\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-15T21:32:46.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiAppHybrid\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\MauiProgram.cs",
+              "RelativeToolTip": "MauiAppHybrid\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-15T21:32:43.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MauiAppHybrid\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\MainPage.xaml",
+              "RelativeToolTip": "MauiAppHybrid\\MainPage.xaml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-15T21:32:39.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BlazorShellContent.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\Components\\BlazorShellContent.cs",
+              "RelativeDocumentMoniker": "MauiAppHybrid\\Components\\BlazorShellContent.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\Components\\BlazorShellContent.cs",
+              "RelativeToolTip": "MauiAppHybrid\\Components\\BlazorShellContent.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-15T21:31:02.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BlazorContentPage.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\Components\\BlazorContentPage.cs",
+              "RelativeDocumentMoniker": "MauiAppHybrid\\Components\\BlazorContentPage.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\Components\\BlazorContentPage.cs",
+              "RelativeToolTip": "MauiAppHybrid\\Components\\BlazorContentPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-15T20:52:35.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "MauiAppHybrid\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\ARCHITECT SE\\SWE_Projects\\DOTNET\\MauiAppHybrid_shell_tab\\MauiAppHybrid\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "MauiAppHybrid\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-15T20:26:48.622Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

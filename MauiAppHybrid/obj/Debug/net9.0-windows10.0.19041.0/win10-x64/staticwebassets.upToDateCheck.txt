@@ -1,0 +1,8 @@
+C:\Users\Lenovo\Desktop\ARCHITECT SE\SWE_Projects\DOTNET\MauiAppHybrid_shell_tab\MauiAppHybrid\wwwroot\css\bootstrap\bootstrap.min.css
+C:\Users\Lenovo\Desktop\ARCHITECT SE\SWE_Projects\DOTNET\MauiAppHybrid_shell_tab\MauiAppHybrid\wwwroot\css\app.css
+C:\Users\Lenovo\Desktop\ARCHITECT SE\SWE_Projects\DOTNET\MauiAppHybrid_shell_tab\MauiAppHybrid\wwwroot\index.html
+C:\Users\Lenovo\Desktop\ARCHITECT SE\SWE_Projects\DOTNET\MauiAppHybrid_shell_tab\MauiAppHybrid\wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\index.html
